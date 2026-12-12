@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+.claude/
+
+# Unpacked CrazyGames build: made by "npm run build:crazy", the finished one is tree-chopper-crazygames.zip
+/crazygames/
+/tree-chopper-crazygames/

@@ -1,0 +1,21 @@
+{
+  "name": "tree-chopper-study",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Three chopper Roblox type game.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:crazy": "vite build --mode crazygames",
+    "preview:crazy": "vite preview --mode crazygames",
+    "trailer": "node trailer/render.mjs wide && node trailer/render.mjs tall"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}
